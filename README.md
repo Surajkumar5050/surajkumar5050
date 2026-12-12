@@ -1,25 +1,26 @@
-<img src="assets/hero.svg" width="100%" alt="Suraj Kumar Sahoo. Founding AI Engineer at WorkBudi. Previously AI Engineer at EdSteps.">
+<p align="center"><img src="assets/hero-noon.gif" width="100%" alt="Suraj Kumar Sahoo. Founding AI Engineer at WorkBudi. Previously AI Engineer at EdSteps. A pixel landscape with a small landmark from each project, painted for the current time of day in India."></p>
 
-I build agents that act. They read your email, chat, calendar and docs, call real tools, keep a log of everything they did, and stop for a yes before anything leaves your account.
-
-I'm the founding AI engineer at [WorkBudi](https://workbudi.com), an AI work OS for teams, and I've written it from the first commit: 850+ commits, an agent called Robin with 150+ tools, MCP as both client and server, and 55k+ real messages processed so far.
-
-Most of my time goes into the parts that make an agent cheap and trustworthy enough to use every day. Loading tool groups only when they're needed cut each turn's prompt by about 70%, and keeping the prefix stable holds the prompt cache hit rate at 78%. Task formation starts on a small, fast model and only moves up to a stronger one when confidence drops below 0.8. Changes get replayed against real production data, read-only, before they ship. One junk-mail filter blocked 158 warm-up tasks that way and lost zero real ones.
-
-Before WorkBudi I was an AI engineer at [EdSteps](https://edsteps.in), where I built their four-agent platform.
-
-### Built in the open
+<p><img src="assets/px/intro.gif" width="100%" alt="Hi, I'm Suraj. I build AI agents that take care of everyday work. They read email, chat and calendars, work inside the apps you already use, and check with you before sending anything."></p>
+<p><img src="assets/px/now.gif" width="100%" alt="Founding AI engineer at WorkBudi. I've worked on it since day one: 850+ commits and over 55,000 real messages handled. I cut the agent's prompts by about 70% and keep a 78% cache hit rate, so replies stay fast and cheap. I test every change on real data before it goes out. Before that, I was an AI engineer at EdSteps, where I built their four-agent platform."></p>
 
 <p>
-<a href="https://github.com/PantherApex/Panther"><img src="assets/panther.svg" width="49%" alt="Panther, a self-hosted agent daemon in Rust with 12 LLM providers behind one config value"></a>
-<a href="https://github.com/Surajkumar5050/zyron-assistant"><img src="assets/zyron.svg" width="49%" alt="Zyron, an offline AI assistant for Windows that makes zero cloud calls"></a>
+<a href="https://workbudi.com"><img src="assets/px/b-workbudi.png" height="40" alt="workbudi.com"></a>
+<a href="https://www.linkedin.com/in/suraj-kumar-sahoo-784454254/"><img src="assets/px/b-linkedin.png" height="40" alt="LinkedIn"></a>
+<a href="https://x.com/surajxai"><img src="assets/px/b-x.png" height="40" alt="X"></a>
+<a href="https://t.me/surajj_ks"><img src="assets/px/b-telegram.png" height="40" alt="Telegram"></a>
+<a href="mailto:surajkumarsyn479@gmail.com"><img src="assets/px/b-email.png" height="40" alt="Email"></a>
 </p>
 
-- [RestoreProof](https://github.com/Surajkumar5050/restoreproof) is a Hermes Agent plugin that rebuilds your app from its backups in an isolated Docker network and checks that real customer journeys still work.
-- [rag_pipeline](https://github.com/Surajkumar5050/rag_pipeline) benchmarks plain semantic search against generative query expansion on a FAISS index.
-- [Rice disease detection](https://github.com/Surajkumar5050/RiceDiseases) is a CNN that spots crop disease from field photos. The patent is filed, with Prof. Abinash S.
+<p><img src="assets/px/h-building.png" width="100%" alt="What I'm building"></p>
+<p><img src="assets/arch-workbudi.gif" width="100%" alt="How WorkBudi works, drawn as a small pixel town at sunrise. Mail, chat, calendar and meeting notes fly in to an office, where they become your to-do list on a notice board. Budi drafts the reply or doc and waits for your yes, then a cart carries the work out to 1,500+ apps. It reaches you on WhatsApp, the web, desktop, phone and Slack, with one morning brief."></p>
 
-### Recent pull requests to other projects
+<p><img src="assets/px/h-open.png" width="100%" alt="My open source projects"></p>
+<p><a href="https://github.com/PantherApex/Panther"><img src="assets/arch-panther.gif" width="100%" alt="Panther, a self-hosted agent in Rust, drawn as a pixel village at night. Messages from Telegram, Discord, Slack, email, Matrix and a terminal arrive at a cottage, and the agent works in a loop of up to 40 rounds, shown as a ring of stones around a fire: think, use tools, remember. A shelf of 12 jars stands for the 12 model providers, local ollama first, and a shed holds its 16 tools plus any MCP server."></a></p>
+<p><a href="https://github.com/Surajkumar5050/zyron-assistant"><img src="assets/arch-zyron.gif" width="100%" alt="Zyron, a desktop assistant whose brain runs on your own PC, drawn as a pixel room at night. You say 'hey pikachu', text it on Telegram, or use the browser. Its brain, qwen2.5-coder 7b on ollama answering in JSON, glows inside the PC. It works your apps, screen, camera, audio, files and the web, and talks back out loud. It goes online only for Telegram, web lookups, your location, and Google speech unless offline mode is on."></a></p>
+<p><a href="https://github.com/Surajkumar5050/restoreproof"><img src="assets/arch-restoreproof.gif" width="100%" alt="RestoreProof, drawn as a pixel island sealed off by a ring of buoys. You start a drill and a person says yes before it runs. The backup crosses to the island, the app boots, and a customer walks in and out. A board of five lamps gives one honest verdict: PASS, PARTIAL, FAIL, BLOCKED or INCONCLUSIVE, with hashed evidence, a measured recovery time and a report that opens offline. In the bundled demo, 55 files are missing, so it says PARTIAL. No model decides the verdict."></a></p>
+<p><a href="https://github.com/Surajkumar5050/rag_pipeline"><img src="assets/px/card-rag.gif" width="49%" alt="rag_pipeline: tests whether letting AI rewrite a search query finds better results than plain search"></a> <a href="https://github.com/Surajkumar5050/RiceDiseases"><img src="assets/px/card-rice.gif" width="49%" alt="Rice disease CNN: a model that spots rice crop diseases from photos. Patent filed."></a></p>
+
+<p><img src="assets/px/h-prs.png" width="100%" alt="My code in other projects"></p>
 
 <!-- prs:start -->
 - [zerodha/gokiteconnect#145](https://github.com/zerodha/gokiteconnect/pull/145) ticker: fix inverted check in SetReconnectMaxDelay <sub>open</sub>
@@ -27,19 +28,10 @@ Before WorkBudi I was an AI engineer at [EdSteps](https://edsteps.in), where I b
 - [NousResearch/hermes-agent#150751](https://github.com/NousResearch/hermes-agent/pull/150751) feat(plugin-catalog): add restoreproof plugin (Plugin Hackathon entry) <sub>merged</sub>
 <!-- prs:end -->
 
-### What I reach for
+<p><img src="assets/px/h-tools.png" width="100%" alt="Tools I use"></p>
+<p><img src="assets/px/tools.gif" width="100%" alt="Agents: Claude, OpenAI, Gemini, Ollama, MCP. Web: TypeScript, Next.js, React, Postgres. Backend: Rust, Tokio, Python, FastAPI, Docker. Mobile, ML: Kotlin, Android, TensorFlow."></p>
 
-**Agents** &nbsp; Claude, OpenAI, Gemini, Ollama, MCP, tool use, multi-agent orchestration, prompt caching, model routing, replay evals<br>
-**Product** &nbsp; TypeScript, Next.js, React, Tailwind, Postgres, pgvector, Supabase, Vercel<br>
-**Systems** &nbsp; Rust, Tokio, Python, FastAPI, Docker<br>
-**Before all this** &nbsp; Kotlin, Java and Android, plus TensorFlow for the rice disease work
+<p><img src="assets/px/h-year.png" width="100%" alt="My GitHub activity this year"></p>
+<p><img src="assets/contrib-pixel.gif" width="100%" alt="My GitHub contributions over the last year as a pixel night sky, one star per day, brighter on busier days"></p>
 
-### The last twelve months
-
-<img src="profile-3d-contrib/contrib-3d.svg" width="100%" alt="My GitHub contributions over the last year as a 3D chart, refreshed daily">
-
-<sub>The cards, the pull request list and this chart refresh themselves every morning from a GitHub Action in this repo.</sub>
-
-<br>
-
-[workbudi.com](https://workbudi.com) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/suraj-kumar-sahoo-784454254/) &nbsp;/&nbsp; [X](https://x.com/surajxai) &nbsp;/&nbsp; [Telegram](https://t.me/surajj_ks) &nbsp;/&nbsp; [surajkumarsyn479@gmail.com](mailto:surajkumarsyn479@gmail.com)
+<sub>The header follows the time of day in India. It, this chart and the pull request list update themselves from a GitHub Action in this repo.</sub>

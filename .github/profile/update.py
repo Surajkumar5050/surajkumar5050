@@ -1,7 +1,6 @@
 """Refreshes the live parts of my profile README.
 
 Runs daily from .github/workflows/profile.yml:
-  - star and fork counts on the project cards in assets/
   - the list of pull requests I've opened on other people's repos
 
 Standard library only, so the workflow doesn't need a pip install.
@@ -19,22 +18,8 @@ HERE = Path(__file__).resolve().parent
 USER = "Surajkumar5050"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
-CARDS = [
-    {
-        "repo": "PantherApex/Panther",
-        "template": "panther.svg",
-        "out": "assets/panther.svg",
-        "title": "Panther",
-        "label": "Panther, a self-hosted agent daemon in Rust. 12 LLM providers behind one config value.",
-    },
-    {
-        "repo": "Surajkumar5050/zyron-assistant",
-        "template": "zyron.svg",
-        "out": "assets/zyron.svg",
-        "title": "Zyron",
-        "label": "Zyron, an offline AI assistant for Windows that makes zero cloud calls.",
-    },
-]
+# the old svg project cards are gone; the pixel scenes replaced them
+CARDS = []
 
 # PRs to my own repos and orgs aren't contributions to other projects
 OWN = {USER.lower(), "pantherapex"}
