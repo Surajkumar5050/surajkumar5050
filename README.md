@@ -23,8 +23,9 @@ Before WorkBudi I built the four-agent platform behind [EdSteps](https://edsteps
 ### Recent pull requests to other projects
 
 <!-- prs:start -->
-- [NousResearch/hermes-agent#168548](https://github.com/NousResearch/hermes-agent/pull/168548) fix(mcp): keep valid content when a tools/call result has off-spec blocks <sub>open</sub>
 - [zerodha/gokiteconnect#145](https://github.com/zerodha/gokiteconnect/pull/145) ticker: fix inverted check in SetReconnectMaxDelay <sub>open</sub>
+- [NousResearch/hermes-agent#168548](https://github.com/NousResearch/hermes-agent/pull/168548) fix(mcp): keep valid content when a tools/call result has off-spec blocks <sub>open</sub>
+- [NousResearch/hermes-agent#150751](https://github.com/NousResearch/hermes-agent/pull/150751) feat(plugin-catalog): add restoreproof plugin (Plugin Hackathon entry) <sub>merged</sub>
 <!-- prs:end -->
 
 ### What I reach for
