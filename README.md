@@ -3,12 +3,14 @@
 <p><img src="assets/px/intro.gif" width="100%" alt="Hi, I'm Suraj. I build AI agents that take care of everyday work. They read email, chat and calendars, work inside the apps you already use, and check with you before sending anything."></p>
 <p><img src="assets/px/now.gif" width="100%" alt="Founding AI engineer at WorkBudi. I've worked on it since day one: 850+ commits and over 55,000 real messages handled. I cut the agent's prompts by about 70% and keep a 78% cache hit rate, so replies stay fast and cheap. I test every change on real data before it goes out. Before that, I was an AI engineer at EdSteps, where I built their four-agent platform."></p>
 
+
+**Suraj Kumar Sahoo** is a Founding AI Engineer at [WorkBudi](https://workbudi.com), previously an AI Engineer at EdSteps. I build AI agents that handle everyday work: they read email, chat and calendars, work inside the apps you already use, and check with you before sending anything.
+
 <p>
 <a href="https://workbudi.com"><img src="assets/px/b-workbudi.png" height="40" alt="workbudi.com"></a>
 <a href="https://www.linkedin.com/in/suraj-kumar-sahoo-784454254/"><img src="assets/px/b-linkedin.png" height="40" alt="LinkedIn"></a>
 <a href="https://x.com/surajxai"><img src="assets/px/b-x.png" height="40" alt="X"></a>
 <a href="https://t.me/surajj_ks"><img src="assets/px/b-telegram.png" height="40" alt="Telegram"></a>
-<a href="mailto:surajkumarsyn479@gmail.com"><img src="assets/px/b-email.png" height="40" alt="Email"></a>
 </p>
 
 <p><img src="assets/px/h-building.png" width="100%" alt="What I'm building"></p>
