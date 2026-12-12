@@ -1,12 +1,12 @@
-<img src="assets/hero.svg" width="100%" alt="Suraj Kumar Sahoo. I build AI agents that do real work, and wait for a yes before they send.">
+<img src="assets/hero.svg" width="100%" alt="Suraj Kumar Sahoo. Founding AI Engineer at WorkBudi. Previously AI Engineer at EdSteps.">
 
 I build agents that act. They read your email, chat, calendar and docs, call real tools, keep a log of everything they did, and stop for a yes before anything leaves your account.
 
-Right now I'm the only engineer at [WorkBudi](https://workbudi.com), an AI work OS for teams. I've written it from the first commit: 850+ commits, an agent called Robin with 150+ tools, MCP as both client and server, and 55k+ real messages processed so far.
+I'm the founding AI engineer at [WorkBudi](https://workbudi.com), an AI work OS for teams, and I've written it from the first commit: 850+ commits, an agent called Robin with 150+ tools, MCP as both client and server, and 55k+ real messages processed so far.
 
 Most of my time goes into the parts that make an agent cheap and trustworthy enough to use every day. Loading tool groups only when they're needed cut each turn's prompt by about 70%, and keeping the prefix stable holds the prompt cache hit rate at 78%. Task formation runs across Haiku, Sonnet and Opus and only escalates when confidence drops below 0.8. Changes get replayed against real production data, read-only, before they ship. One junk-mail filter blocked 158 warm-up tasks that way and lost zero real ones.
 
-Before WorkBudi I built the four-agent platform behind [EdSteps](https://edsteps.in).
+Before WorkBudi I was an AI engineer at [EdSteps](https://edsteps.in), where I built their four-agent platform.
 
 ### Built in the open
 
@@ -16,7 +16,6 @@ Before WorkBudi I built the four-agent platform behind [EdSteps](https://edsteps
 </p>
 
 - [RestoreProof](https://github.com/Surajkumar5050/restoreproof) is a Hermes Agent plugin that rebuilds your app from its backups in an isolated Docker network and checks that real customer journeys still work.
-- [Bull AI](https://github.com/Surajkumar5050/bullai-report-generator) turns earnings PDFs and investor decks into a three-page equity research report.
 - [rag_pipeline](https://github.com/Surajkumar5050/rag_pipeline) benchmarks plain semantic search against generative query expansion on a FAISS index.
 - [Rice disease detection](https://github.com/Surajkumar5050/RiceDiseases) is a CNN that spots crop disease from field photos. The patent is filed, with Prof. Abinash S.
 
