@@ -4,7 +4,7 @@ I build agents that act. They read your email, chat, calendar and docs, call rea
 
 I'm the founding AI engineer at [WorkBudi](https://workbudi.com), an AI work OS for teams, and I've written it from the first commit: 850+ commits, an agent called Robin with 150+ tools, MCP as both client and server, and 55k+ real messages processed so far.
 
-Most of my time goes into the parts that make an agent cheap and trustworthy enough to use every day. Loading tool groups only when they're needed cut each turn's prompt by about 70%, and keeping the prefix stable holds the prompt cache hit rate at 78%. Task formation runs across Haiku, Sonnet and Opus and only escalates when confidence drops below 0.8. Changes get replayed against real production data, read-only, before they ship. One junk-mail filter blocked 158 warm-up tasks that way and lost zero real ones.
+Most of my time goes into the parts that make an agent cheap and trustworthy enough to use every day. Loading tool groups only when they're needed cut each turn's prompt by about 70%, and keeping the prefix stable holds the prompt cache hit rate at 78%. Task formation starts on a small, fast model and only moves up to a stronger one when confidence drops below 0.8. Changes get replayed against real production data, read-only, before they ship. One junk-mail filter blocked 158 warm-up tasks that way and lost zero real ones.
 
 Before WorkBudi I was an AI engineer at [EdSteps](https://edsteps.in), where I built their four-agent platform.
 
