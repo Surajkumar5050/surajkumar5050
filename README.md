@@ -1,86 +1,45 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3000&pause=1200&color=FF0000&center=true&vCenter=true&width=750&lines=Hi+there...;I'm+Suraj+Kumar+Sahoo!+👋;App+Developer;ML+Patent+Holder;AI+Automator;Niche+Developer." />
+<img src="assets/hero.svg" width="100%" alt="Suraj Kumar Sahoo. I build AI agents that do real work, and wait for a yes before they send.">
+
+I build agents that act. They read your email, chat, calendar and docs, call real tools, keep a log of everything they did, and stop for a yes before anything leaves your account.
+
+Right now I'm the only engineer at [WorkBudi](https://workbudi.com), an AI work OS for teams. I've written it from the first commit: 850+ commits, an agent called Robin with 150+ tools, MCP as both client and server, and 55k+ real messages processed so far.
+
+Most of my time goes into the parts that make an agent cheap and trustworthy enough to use every day. Loading tool groups only when they're needed cut each turn's prompt by about 70%, and keeping the prefix stable holds the prompt cache hit rate at 78%. Task formation runs across Haiku, Sonnet and Opus and only escalates when confidence drops below 0.8. Changes get replayed against real production data, read-only, before they ship. One junk-mail filter blocked 158 warm-up tasks that way and lost zero real ones.
+
+Before WorkBudi I built the four-agent platform behind [EdSteps](https://edsteps.in).
+
+### Built in the open
+
+<p>
+<a href="https://github.com/PantherApex/Panther"><img src="assets/panther.svg" width="49%" alt="Panther, a self-hosted agent daemon in Rust with 12 LLM providers behind one config value"></a>
+<a href="https://github.com/Surajkumar5050/zyron-assistant"><img src="assets/zyron.svg" width="49%" alt="Zyron, an offline AI assistant for Windows that makes zero cloud calls"></a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000&height=2&section=header&reversal=true&animation=twinkling&width=80%" />
-</p>
+- [RestoreProof](https://github.com/Surajkumar5050/restoreproof) is a Hermes Agent plugin that rebuilds your app from its backups in an isolated Docker network and checks that real customer journeys still work.
+- [Bull AI](https://github.com/Surajkumar5050/bullai-report-generator) turns earnings PDFs and investor decks into a three-page equity research report.
+- [rag_pipeline](https://github.com/Surajkumar5050/rag_pipeline) benchmarks plain semantic search against generative query expansion on a FAISS index.
+- [Rice disease detection](https://github.com/Surajkumar5050/RiceDiseases) is a CNN that spots crop disease from field photos. The patent is filed, with Prof. Abinash S.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/surajkumar5050/surajkumar5050/main/assets/candle.gif" height="32"/>
-  &nbsp;&nbsp;&nbsp;
-  <b>AI Engineer</b>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/surajkumar5050/surajkumar5050/main/assets/candle.gif" height="32"/>
-</p>
+### Recent pull requests to other projects
 
+<!-- prs:start -->
+- [NousResearch/hermes-agent#168548](https://github.com/NousResearch/hermes-agent/pull/168548) fix(mcp): keep valid content when a tools/call result has off-spec blocks <sub>open</sub>
+- [zerodha/gokiteconnect#145](https://github.com/zerodha/gokiteconnect/pull/145) ticker: fix inverted check in SetReconnectMaxDelay <sub>open</sub>
+<!-- prs:end -->
 
+### What I reach for
 
-<img align="right"
-     src="https://raw.githubusercontent.com/surajkumar5050/surajkumar5050/main/assets/right.gif"
-     width="300"/>
+**Agents** &nbsp; Claude, OpenAI, Gemini, Ollama, MCP, tool use, multi-agent orchestration, prompt caching, model routing, replay evals<br>
+**Product** &nbsp; TypeScript, Next.js, React, Tailwind, Postgres, pgvector, Supabase, Vercel<br>
+**Systems** &nbsp; Rust, Tokio, Python, FastAPI, Docker<br>
+**Before all this** &nbsp; Kotlin, Java and Android, plus TensorFlow for the rice disease work
 
-### About Me
+### The last twelve months
 
-- Building a desktop life-automation assistant  
-- Android Developer (Cross-Platform)  
-- Backend Builder  
-- Odisha, India  
+<img src="profile-3d-contrib/contrib-3d.svg" width="100%" alt="My GitHub contributions over the last year as a 3D chart, refreshed daily">
+
+<sub>The cards, the pull request list and this chart refresh themselves every morning from a GitHub Action in this repo.</sub>
 
 <br>
 
-<a href="mailto:surajkumarsyn479@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://t.me/surajj_ks">
-  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/suraj-kumar-sahoo-784454254/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br clear="right"/>
-
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000&height=2&section=header&reversal=true&animation=twinkling&width=85%" />
-</p>
-
-<h2 align="center">
-  Languages • Frameworks • Tools
-</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,c,kotlin,js,dart,androidstudio&perline=7" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,firebase,tensorflow,opencv,raspberrypi,linux,bash&perline=7" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gradle,vscode,idea,pycharm,eclipse&perline=7" />
-</p>
-
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000&height=2&section=header&animation=twinkling&width=85%" />
-</p>
-
-<h2 align="center">Contribution Graph</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Surajkumar5050&bg_color=000000&color=FF0000&line=FF0000&point=FFFFFF&area=true&hide_border=true" />
-</p>
-
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000&height=2&section=header&animation=twinkling&width=85%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</p>
+[workbudi.com](https://workbudi.com) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/suraj-kumar-sahoo-784454254/) &nbsp;/&nbsp; [X](https://x.com/surajxai) &nbsp;/&nbsp; [Telegram](https://t.me/surajj_ks) &nbsp;/&nbsp; [surajkumarsyn479@gmail.com](mailto:surajkumarsyn479@gmail.com)
