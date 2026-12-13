@@ -1,7 +1,5 @@
 <p align="center"><img src="assets/nameplate.gif" width="100%" alt="A pixel storefront on a blossom street, with waterfalls behind it. The sign reads Suraj Kumar Sahoo, Founding AI Engineer at WorkBudi."></p>
 
-<p><img src="assets/petals-1.gif" width="100%" alt=""></p>
-
 Hi, I'm Suraj. I build AI agents that take care of everyday work. They read your email, chat and calendar, work inside the apps you already use, and check with you before they send anything.
 
 I'm the founding AI engineer at [WorkBudi](https://workbudi.com). Before that I was an AI engineer at EdSteps. I live in Odisha, India, and finished my B.Tech in computer science in 2025.
@@ -15,8 +13,6 @@ I'm the founding AI engineer at [WorkBudi](https://workbudi.com). Before that I 
 My part so far: 850+ commits and more than 55,000 real messages handled. I cut the agent's prompts by about 70% and keep the prompt cache hit rate near 78%, so replies stay fast and cheap. Every change gets tested on real data before it ships.
 
 **EdSteps**, before WorkBudi. EdSteps helps students plan study abroad and careers. I built its AI platform: four agents (Atlas for career direction, Sage for research, Compass for documents, Nexus for life abroad), vector search over mentors, universities and countries, a fallback to a second model provider when the first one fails, and a seven-stage pipeline that writes each student's Direction Report.
-
-<p><img src="assets/petals-2.gif" width="100%" alt=""></p>
 
 ## Things I've built
 
@@ -37,8 +33,6 @@ My part so far: 850+ commits and more than 55,000 real messages handled. I cut t
 - [NousResearch/hermes-agent#150751](https://github.com/NousResearch/hermes-agent/pull/150751) feat(plugin-catalog): add restoreproof plugin (Plugin Hackathon entry) <sub>merged</sub>
 <!-- prs:end -->
 
-<p><img src="assets/petals-3.gif" width="100%" alt=""></p>
-
 ## Tools I use
 
 | | |
@@ -47,8 +41,6 @@ My part so far: 850+ commits and more than 55,000 real messages handled. I cut t
 | Web | TypeScript, Next.js, React, Postgres |
 | Backend | Rust, Tokio, Python, FastAPI, Docker |
 | Mobile and ML | Kotlin, Android, TensorFlow |
-
-<p><img src="assets/petals-4.gif" width="100%" alt=""></p>
 
 ## My street
 
