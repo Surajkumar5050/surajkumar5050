@@ -63,8 +63,4 @@ Every building on this street is one of my projects, and each one is doing its j
 - **EdSteps**: four banners for the four agents, and a student heading out with a plan.
 - **RestoreProof**: a backup crate rolls into the vault, the plant regrows under glass, and the lamps settle on a verdict.
 
-That's me in the navy hoodie, walking from door to door.
-
-The street is live. Every 30 minutes it is redrawn for the time in India and the weather in Odisha, so you might find it at dawn, in the afternoon sun, at golden hour or at night, and in clear skies, fog, rain or a thunderstorm. The clock on the EdSteps tower and the ticker on the stall show the real time and weather, and a different pet wanders by now and then.
-
 <p><img src="assets/contrib-pixel.gif" width="100%" alt="My GitHub contributions over the last year as a pixel night sky, one star per day, brighter on busier days"></p>
