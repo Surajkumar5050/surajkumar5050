@@ -1,28 +1,31 @@
-<p align="center"><img src="assets/hero-morning.gif" width="100%" alt="Suraj Kumar Sahoo. Founding AI Engineer at WorkBudi. Previously AI Engineer at EdSteps. A pixel landscape with a small landmark from each project, painted for the current time of day in India."></p>
+<p align="center"><img src="assets/nameplate.gif" width="100%" alt="A pixel storefront on a blossom street, with waterfalls behind it. The sign reads Suraj Kumar Sahoo, Founding AI Engineer at WorkBudi."></p>
 
-<p><img src="assets/px/intro.gif" width="100%" alt="Hi, I'm Suraj. I build AI agents that take care of everyday work. They read email, chat and calendars, work inside the apps you already use, and check with you before sending anything."></p>
-<p><img src="assets/px/now.gif" width="100%" alt="Founding AI engineer at WorkBudi. I've worked on it since day one: 850+ commits and over 55,000 real messages handled. I cut the agent's prompts by about 70% and keep a 78% cache hit rate, so replies stay fast and cheap. I test every change on real data before it goes out. Before that, I was an AI engineer at EdSteps, where I built their four-agent platform."></p>
+Hi, I'm Suraj. I build AI agents that take care of everyday work. They read your email, chat and calendar, work inside the apps you already use, and check with you before they send anything.
 
+I'm the founding AI engineer at [WorkBudi](https://workbudi.com). Before that I was an AI engineer at EdSteps. I live in Odisha, India, and finished my B.Tech in computer science in 2025.
 
-**Suraj Kumar Sahoo** is a Founding AI Engineer at [WorkBudi](https://workbudi.com), previously an AI Engineer at EdSteps. I build AI agents that handle everyday work: they read email, chat and calendars, work inside the apps you already use, and check with you before sending anything.
+[workbudi.com](https://workbudi.com) · [LinkedIn](https://www.linkedin.com/in/suraj-kumar-sahoo-784454254/) · [X](https://x.com/surajxai) · [Telegram](https://t.me/surajj_ks)
 
-<p>
-<a href="https://workbudi.com"><img src="assets/px/b-workbudi.png" height="40" alt="workbudi.com"></a>
-<a href="https://www.linkedin.com/in/suraj-kumar-sahoo-784454254/"><img src="assets/px/b-linkedin.png" height="40" alt="LinkedIn"></a>
-<a href="https://x.com/surajxai"><img src="assets/px/b-x.png" height="40" alt="X"></a>
-<a href="https://t.me/surajj_ks"><img src="assets/px/b-telegram.png" height="40" alt="Telegram"></a>
-</p>
+## What I work on
 
-<p><img src="assets/px/h-building.png" width="100%" alt="What I'm building"></p>
-<p><img src="assets/arch-workbudi.gif" width="100%" alt="How WorkBudi works, drawn as a small pixel town at sunrise. Mail, chat, calendar and meeting notes fly in to an office, where they become your to-do list on a notice board. Budi drafts the reply or doc and waits for your yes, then a cart carries the work out to 1,500+ apps. It reaches you on WhatsApp, the web, desktop, phone and Slack, with one morning brief."></p>
+**[WorkBudi](https://workbudi.com)**, since day one. Budi reads what comes in across mail, chat, calendar and meetings and turns it into your to-do list. It drafts the reply or the document, then waits for your yes before anything goes out. You can reach it on WhatsApp, the web, desktop, phone and Slack, and it works across 1,500+ apps.
 
-<p><img src="assets/px/h-open.png" width="100%" alt="My open source projects"></p>
-<p><a href="https://github.com/PantherApex/Panther"><img src="assets/arch-panther.gif" width="100%" alt="Panther, a self-hosted agent in Rust, drawn as a pixel village at night. Messages from Telegram, Discord, Slack, email, Matrix and a terminal arrive at a cottage, and the agent works in a loop of up to 40 rounds, shown as a ring of stones around a fire: think, use tools, remember. A shelf of 12 jars stands for the 12 model providers, local ollama first, and a shed holds its 16 tools plus any MCP server."></a></p>
-<p><a href="https://github.com/Surajkumar5050/zyron-assistant"><img src="assets/arch-zyron.gif" width="100%" alt="Zyron, a desktop assistant whose brain runs on your own PC, drawn as a pixel room at night. You say 'hey pikachu', text it on Telegram, or use the browser. Its brain, qwen2.5-coder 7b on ollama answering in JSON, glows inside the PC. It works your apps, screen, camera, audio, files and the web, and talks back out loud. It goes online only for Telegram, web lookups, your location, and Google speech unless offline mode is on."></a></p>
-<p><a href="https://github.com/Surajkumar5050/restoreproof"><img src="assets/arch-restoreproof.gif" width="100%" alt="RestoreProof, drawn as a pixel island sealed off by a ring of buoys. You start a drill and a person says yes before it runs. The backup crosses to the island, the app boots, and a customer walks in and out. A board of five lamps gives one honest verdict: PASS, PARTIAL, FAIL, BLOCKED or INCONCLUSIVE, with hashed evidence, a measured recovery time and a report that opens offline. In the bundled demo, 55 files are missing, so it says PARTIAL. No model decides the verdict."></a></p>
-<p><a href="https://github.com/Surajkumar5050/rag_pipeline"><img src="assets/px/card-rag.gif" width="49%" alt="rag_pipeline: tests whether letting AI rewrite a search query finds better results than plain search"></a> <a href="https://github.com/Surajkumar5050/RiceDiseases"><img src="assets/px/card-rice.gif" width="49%" alt="Rice disease CNN: a model that spots rice crop diseases from photos. Patent filed."></a></p>
+My part so far: 850+ commits and more than 55,000 real messages handled. I cut the agent's prompts by about 70% and keep the prompt cache hit rate near 78%, so replies stay fast and cheap. Every change gets tested on real data before it ships.
 
-<p><img src="assets/px/h-prs.png" width="100%" alt="My code in other projects"></p>
+**EdSteps**, before WorkBudi. EdSteps helps students plan study abroad and careers. I built its AI platform: four agents (Atlas for career direction, Sage for research, Compass for documents, Nexus for life abroad), vector search over mentors, universities and countries, a fallback to a second model provider when the first one fails, and a seven-stage pipeline that writes each student's Direction Report.
+
+## Things I've built
+
+| Project | What it does |
+|---|---|
+| [Panther](https://github.com/PantherApex/Panther) | A self-hosted agent that runs on your own machine, written in Rust. You message it from Telegram, Discord, Slack, email or Matrix. It runs fully local on Ollama or on any of 12 cloud providers, and it can run commands, browse the web, capture media and schedule tasks. |
+| [Zyron](https://github.com/Surajkumar5050/zyron-assistant) | A private desktop assistant for Windows, with its brain running locally on Ollama. Talk to it by voice or from Telegram, and it works your apps, files, screen and camera. 120+ stars. |
+| [RestoreProof](https://github.com/Surajkumar5050/restoreproof) | Recovery drills for Hermes Agent. It rebuilds your app from its backups in isolation, checks that customers' journeys still work, and gives one verdict: PASS, PARTIAL, FAIL, BLOCKED or INCONCLUSIVE. Now in the Hermes plugin catalog. |
+| Spread Engine | A market-making bot for Binance. It quotes both sides of the book on spot and perpetual futures, earns the spread without betting on direction, and shows fills and risk on a live terminal dashboard. |
+| [rag_pipeline](https://github.com/Surajkumar5050/rag_pipeline) | Tests whether letting an AI rewrite a search query finds better results than plain search. |
+| [Rice disease CNN](https://github.com/Surajkumar5050/RiceDiseases) | Spots rice crop diseases from leaf photos. Patent filed. |
+
+## My code in other projects
 
 <!-- prs:start -->
 - [zerodha/gokiteconnect#145](https://github.com/zerodha/gokiteconnect/pull/145) ticker: fix inverted check in SetReconnectMaxDelay <sub>open</sub>
@@ -30,10 +33,30 @@
 - [NousResearch/hermes-agent#150751](https://github.com/NousResearch/hermes-agent/pull/150751) feat(plugin-catalog): add restoreproof plugin (Plugin Hackathon entry) <sub>merged</sub>
 <!-- prs:end -->
 
-<p><img src="assets/px/h-tools.png" width="100%" alt="Tools I use"></p>
-<p><img src="assets/px/tools.gif" width="100%" alt="Agents: Claude, OpenAI, Gemini, Ollama, MCP. Web: TypeScript, Next.js, React, Postgres. Backend: Rust, Tokio, Python, FastAPI, Docker. Mobile, ML: Kotlin, Android, TensorFlow."></p>
+## Tools I use
 
-<p><img src="assets/px/h-year.png" width="100%" alt="My GitHub activity this year"></p>
+| | |
+|---|---|
+| Agents | Claude, OpenAI, Gemini, Ollama, MCP |
+| Web | TypeScript, Next.js, React, Postgres |
+| Backend | Rust, Tokio, Python, FastAPI, Docker |
+| Mobile and ML | Kotlin, Android, TensorFlow |
+
+## My street
+
+<p align="center"><img src="https://raw.githubusercontent.com/Surajkumar5050/surajkumar5050/live/street.gif" width="100%" alt="A pixel-art street beside a canal, drawn for the current time and weather in Odisha. Each building is one of Suraj's projects: the Spread Engine stall, WorkBudi's office, Zyron's observatory, Panther's forge, the EdSteps academy and the RestoreProof vault. Suraj walks from door to door checking on each one."></p>
+
+Every building on this street is one of my projects, and each one is doing its job:
+
+- **Spread Engine**: the stall's ticker shows the bid and the ask, and the coins pile up from the gap between them.
+- **WorkBudi**: mail, chats, invites and meeting notes fly into the rooftop funnel and turn into cards on the to-do board. Budi wheels the finished work down the street.
+- **Zyron**: the screens inside the observatory scroll, and the robot at the door answers out loud.
+- **Panther**: birds from six chat apps land on the forge roof. Three lights circle the gear: think, use tools, remember.
+- **EdSteps**: four banners for the four agents, and a student heading out with a plan.
+- **RestoreProof**: a backup crate rolls into the vault, the plant regrows under glass, and the lamps settle on a verdict.
+
+That's me in the navy hoodie, walking from door to door.
+
+The street is live. Every 30 minutes it is redrawn for the time in India and the weather in Odisha, so you might find it at dawn, in the afternoon sun, at golden hour or at night, and in clear skies, fog, rain or a thunderstorm. The clock on the EdSteps tower and the ticker on the stall show the real time and weather, and a different pet wanders by now and then.
+
 <p><img src="assets/contrib-pixel.gif" width="100%" alt="My GitHub contributions over the last year as a pixel night sky, one star per day, brighter on busier days"></p>
-
-<sub>The header follows the time of day in India. It, this chart and the pull request list update themselves from a GitHub Action in this repo.</sub>
