@@ -44,7 +44,7 @@ My part so far: 850+ commits and more than 55,000 real messages handled. I cut t
 
 ## My street
 
-<p align="center"><img src="https://raw.githubusercontent.com/Surajkumar5050/surajkumar5050/live/street.gif" width="100%" alt="A pixel-art street beside a canal, drawn for the current time and weather in Odisha. Each building is one of Suraj's projects: the Spread Engine stall, WorkBudi's office, Zyron's observatory, Panther's forge, the EdSteps academy and the RestoreProof vault. Suraj walks from door to door checking on each one."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Surajkumar5050/surajkumar5050/refs/heads/live/street.gif" width="100%" alt="A pixel-art street beside a canal, drawn for the current time and weather in Odisha. Each building is one of Suraj's projects: the Spread Engine stall, WorkBudi's office, Zyron's observatory, Panther's forge, the EdSteps academy and the RestoreProof vault. Suraj walks from door to door checking on each one."></p>
 
 Every building on this street is one of my projects, and each one is doing its job:
 
