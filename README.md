@@ -28,7 +28,7 @@ My part so far: 850+ commits and more than 55,000 real messages handled. I cut t
 ## My code in other projects
 
 <!-- prs:start -->
-- [StaysUp/agentbus-cockpit#142](https://github.com/StaysUp/agentbus-cockpit/pull/142) Show short file paths for links into the session's copy <sub>open</sub>
+- [StaysUp/agentbus-cockpit#142](https://github.com/StaysUp/agentbus-cockpit/pull/142) Show short file paths for links into the session's copy <sub>merged</sub>
 - [zerodha/gokiteconnect#145](https://github.com/zerodha/gokiteconnect/pull/145) ticker: fix inverted check in SetReconnectMaxDelay <sub>open</sub>
 - [NousResearch/hermes-agent#168548](https://github.com/NousResearch/hermes-agent/pull/168548) fix(mcp): keep valid content when a tools/call result has off-spec blocks <sub>open</sub>
 - [NousResearch/hermes-agent#150751](https://github.com/NousResearch/hermes-agent/pull/150751) feat(plugin-catalog): add restoreproof plugin (Plugin Hackathon entry) <sub>merged</sub>
